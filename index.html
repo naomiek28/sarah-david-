@@ -1,0 +1,191 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Mariage Sarah & David</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="mariage.css">
+</head>
+<body>
+
+    <video id="music" loop playsinline preload="auto">
+        <source src="echet-hayil.mp4" type="video/mp4">
+    </video>
+
+    <button class="music-button" id="musicButton" type="button">
+        Lancer la musique
+    </button>
+
+    <main class="invitation">
+        <div class="background-layer">
+            <img src="background-violet.jpg" alt="">
+        </div>
+
+        <section class="panel first-panel">
+            <div class="content reveal-card">
+                <p class="small reveal-item">Avec la bénédiction d’Hachem</p>
+
+                <img class="wedding-logo reveal-item" src="logo-sd.png" alt="Logo Sarah et David">
+
+                <h1 class="reveal-title">Sarah & David</h1>
+
+                <div class="countdown reveal-item">
+                    <div>
+                        <strong id="days">00</strong>
+                        <span>jours</span>
+                    </div>
+                    <div>
+                        <strong id="hours">00</strong>
+                        <span>heures</span>
+                    </div>
+                    <div>
+                        <strong id="minutes">00</strong>
+                        <span>minutes</span>
+                    </div>
+                    <div>
+                        <strong id="seconds">00</strong>
+                        <span>secondes</span>
+                    </div>
+                </div>
+
+                <p class="text reveal-item">
+                    Ont l’immense joie de vous convier à leur mariage,
+                    dans une atmosphère de lumière, d’amour et de joie.
+                </p>
+
+                <div class="details reveal-item">
+                    <p>Dimanche 18 août 2026</p>
+                    <p>à 20h00</p>
+                    <p>Château de Belle-Rive</p>
+                </div>
+
+                <p class="scroll reveal-item">Déroulez l’invitation</p>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="content reveal-card">
+                <p class="small reveal-item">La cérémonie</p>
+                <h2 class="reveal-title">Houppa</h2>
+
+                <p class="text reveal-item">
+                    Nous serons heureux de vous accueillir pour partager ce moment sacré,
+                    entourés de nos familles et de nos proches.
+                </p>
+
+                <div class="details reveal-item">
+                    <p>Kabalat Panim à 19h30</p>
+                    <p>Houppa à 20h00</p>
+                    <p>Château de Belle-Rive</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="content reveal-card">
+                <p class="small reveal-item">Après la cérémonie</p>
+                <h2 class="reveal-title">Réception</h2>
+
+                <p class="text reveal-item">
+                    La soirée se poursuivra autour d’un dîner,
+                    de musique et de joie pour célébrer ensemble cette belle union.
+                </p>
+
+                <div class="details reveal-item">
+                    <p>Réception après la Houppa</p>
+                    <p>Dans les salons du château</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="content reveal-card">
+                <p class="small reveal-item">Après le mariage</p>
+                <h2 class="reveal-title">Chabbat Hatan</h2>
+
+                <p class="text reveal-item">
+                    Les familles seront heureuses de prolonger cette grande joie autour
+                    du Chabbat Hatan, dans une ambiance familiale et remplie de berakhot.
+                </p>
+
+                <div class="details reveal-item">
+                    <p>Chabbat 24 août 2026</p>
+                    <p>Synagogue Beth Chalom</p>
+                    <p>12 rue des Jardins, Nice</p>
+                </div>
+
+                <div class="program reveal-item">
+                    <p><strong>Vendredi soir</strong> · Office puis repas de Chabbat</p>
+                    <p><strong>Chabbat matin</strong> · Office, Séfer Torah et kiddouch</p>
+                    <p><strong>Après-midi</strong> · Séouda chelichit et chants</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="content reveal-card">
+                <p class="small reveal-item">Accès à la salle</p>
+                <h2 class="reveal-title">Venir au mariage</h2>
+
+                <p class="text reveal-item">
+                    Le mariage aura lieu au Château de Belle-Rive.
+                </p>
+
+                <div class="access-links reveal-item">
+                    <a href="https://waze.com/ul?q=Chateau%20de%20Belle-Rive&navigate=yes" target="_blank" rel="noopener">
+                        Ouvrir Waze
+                    </a>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=Chateau%20de%20Belle-Rive" target="_blank" rel="noopener">
+                        Ouvrir Google Maps
+                    </a>
+
+                    <button id="calendarButton" type="button">
+                        Ajouter au calendrier
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel" id="rsvp">
+            <div class="content reveal-card">
+                <p class="small reveal-item">Réponse souhaitée</p>
+                <h2 class="reveal-title">RSVP</h2>
+
+                <p class="text reveal-item">
+                    Merci de confirmer votre présence afin que nous puissions
+                    préparer cette célébration avec soin.
+                </p>
+
+                <form class="rsvp-form reveal-item" id="rsvpForm">
+                    <input id="guestName" type="text" placeholder="Votre nom et prénom" required>
+
+                    <select id="guestPresence" required>
+                        <option value="Je serai présent(e)">Je serai présent(e)</option>
+                        <option value="Je ne pourrai pas être présent(e)">Je ne pourrai pas être présent(e)</option>
+                    </select>
+
+                    <select id="guestEvent" required>
+                        <option value="Mariage uniquement">Mariage uniquement</option>
+                        <option value="Mariage et Chabbat Hatan">Mariage et Chabbat Hatan</option>
+                        <option value="Chabbat Hatan uniquement">Chabbat Hatan uniquement</option>
+                    </select>
+
+                    <input id="guestNumber" type="number" min="1" placeholder="Nombre d’adultes" required>
+                    <input id="guestChildren" type="number" min="0" placeholder="Nombre d’enfants">
+
+                    <textarea id="guestMessage" placeholder="Message, régime alimentaire ou précision"></textarea>
+
+                    <button type="submit">Envoyer ma réponse sur WhatsApp</button>
+                </form>
+
+                <a class="rsvp-call reveal-item" href="tel:+972534235534">Appeler directement</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="mariage.js"></script>
+</body>
+</html>
